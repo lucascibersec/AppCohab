@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Cohab Facilite Delta",
+    "slug": "app-cohab-delta",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lucas.appcohab"
+    },
+    "android": {
+      "package": "com.lucas.appcohab",
+      "versionCode": 3
+    },
+    "extra": {
+      "eas": {
+        "projectId": "50c7754b-db29-41ce-a35b-910d9f3f79b5"
+      }
+    }
+  }
+}
