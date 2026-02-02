@@ -2,9 +2,9 @@ import { initializeApp } from "firebase/app";
 import { getDatabase } from "firebase/database";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDQoIWJRs2bykJPiadaniJteavMYXSA_Ug",
+  // Agora ele busca a chave do arquivo .env de forma segura
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY, 
   authDomain: "cohab-facilite.firebaseapp.com",
-  // URL copiada do seu console
   databaseURL: "https://cohab-facilite-default-rtdb.firebaseio.com", 
   projectId: "cohab-facilite",
   storageBucket: "cohab-facilite.firebasestorage.app",
